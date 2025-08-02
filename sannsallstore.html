@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Pricelist Game - SANNSALL STORE</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to right, #002230, #40BCE7, #0A2A38);
+      margin: 0;
+      padding: 40px 20px;
+      color: #000000;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .header img {
+      width: 120px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(157, 102, 102, 0.4);
+    }
+
+    .header h1 {
+      margin-top: 15px;
+      font-size: 28px;
+      color: #FFA400;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .button-container {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+    }
+
+    .game-button {
+      background: #1abc9c;
+      border: none;
+      padding: 15px 30px;
+      border-radius: 8px;
+      color: white;
+      font-weight: bold;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .game-button:hover {
+      background: #16a085;
+    }
+
+    .pricelist {
+      display: none;
+      max-width: 600px;
+      margin: 0 auto;
+      background: #ffffff10;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+      transition: all 0.5s ease-in-out;
+    }
+
+    .pricelist h3 {
+      margin-top: 0;
+      font-size: 24px;
+      color: #F7C501;
+      text-align: center;
+    }
+
+    ul {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    ul li {
+      background: #ffffff15;
+      margin: 10px 0;
+      padding: 15px;
+      border-radius: 10px;
+      font-weight: 500;
+      font-size: 16px;
+      transition: transform 0.2s;
+    }
+
+    ul li:hover {
+      transform: scale(1.03);
+      background: #ffffff25;
+    }
+
+    @media (max-width: 600px) {
+      .game-button {
+        width: 100%;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- LOGO DAN NAMA TOKO -->
+  <div class="header">
+    <a href="https://ibb.co/4vtJmbd" target="_blank">
+      <img src="https://i.ibb.co/f6FQ13v/20250801-125509.jpg" alt="SANNSALL STORE Logo">
+    </a>
+    <h1>SANNSALL STORE</h1>
+  </div>
+
+  <h2>📋 Pilih Game untuk Lihat Pricelist</h2>
+  
+  <div class="button-container">
+    <button class="game-button" onclick="showPricelist('bloodstrike')">Blood Strike</button>
+    <button class="game-button" onclick="showPricelist('mobilelegend')">Mobile Legend</button>
+    <button class="game-button" onclick="showPricelist('freefire')">Free Fire</button>
+    <button class="game-button" onclick="showPricelist('pubg')">PUBG Mobile</button>
+    <button class="game-button" onclick="showPricelist('honorofkings')">Honor of Kings</button>
+    <button class="game-button" onclick="showPricelist('codm')">COD Mobile</button>
+  </div>
+
+  <!-- BLOOD STRIKE -->
+  <div id="bloodstrike" class="pricelist">
+    <h3>🎯 Blood Strike</h3>
+    <ul>
+      <li>100 Gold - Rp13.000</li>
+      <li>300 Gold - Rp39.000</li>
+      <li>500 Gold - Rp59.000</li>
+      <li>1000 Gold - Rp111.000</li>
+      <li>2000 gold - Rp219.000</li>
+    </ul>
+  </div>
+
+  <!-- MOBILE LEGEND -->
+  <div id="mobilelegend" class="pricelist">
+    <h3>⚔️ Mobile Legend</h3>
+    <ul>
+      <li>1x weakly diamond pass - Rp30.000</li>
+      <li>112 Diamonds - Rp34.000</li>
+      <li>172 Diamonds - Rp47.000</li>
+      <li>257 Diamonds - Rp65.000</li>
+      <li>706 Diamonds - Rp180.000</li>
+      <li>3x weakly diamond pass- Rp86.000</li>
+      <li>4x weakly diamond pass- 113.000</li>
+    </ul>
+  </div>
+
+  <!-- FREE FIRE -->
+  <div id="freefire" class="pricelist">
+  <h3>FREE FIRE</h3>
+    <ul>
+      <li>70 Diamonds - Rp13.000</li>
+      <li>140 Diamonds - Rp22.000</li>
+      <li>355 Diamonds - Rp50.000</li>
+      <li>720 Diamonds - Rp95.000</li>
+      <li>membership level up pass- Rp20.000</li>
+    </ul>
+  </div>
+
+  <!-- PUBG MOBILE -->
+  <div id="pubg" class="pricelist">
+    <h3>🔫 PUBG Mobile</h3>
+    <ul>
+      <li>60 UC - Rp10.000</li>
+      <li>300 UC - Rp76.000</li>
+      <li>525 UC - Rp135.000</li>
+      <li>1750 UC - Rp380.000</li>
+      <li>2500 UC - Rp515.000</li>
+      <li>royal pass + 70 unknown cash- Rp158.000</li>
+    </ul>
+  </div>
+
+  <!-- HONOR OF KINGS -->
+  <div id="honorofkings" class="pricelist">
+    <h3>⚔️ Honor of Kings</h3>
+    <ul>
+      <li>240 Token - Rp45.000</li>
+      <li>560 Token - Rp96.000</li>
+      <li>1200 Token - Rp223.000</li>
+      <li>weekly of king card - Rp20.000</li>
+      <li> HOK weekly card plus - Rp48.000 </li>
+    </ul>
+  </div>
+
+  <!-- CODM -->
+  <div id="codm" class="pricelist">
+    <h3>🎮 Call of Duty Mobile (CODM)</h3>
+    <ul>
+      <li>106 CP - Rp25.000</li>
+      <li>264 CP - Rp50.000</li>
+      <li>528 CP - Rp107.000</li>
+      <li>1056 CP - Rp185.000</li>
+      <li>1584 CP - Rp225.000</li>
+    </ul>
+  </div>
+  
+ <h2>📌kalau budget mu gak sesuai atau mau order bisa chat admin 
+   owner:08951623158
+   admin:085752336858</h2>
+
+  <script>
+    function showPricelist(id) {
+      const sections = document.querySelectorAll('.pricelist');
+      sections.forEach(section => section.style.display = 'none');
+      document.getElementById(id).style.display =
+      'block'
+
+    }
+  </script>
+
+</body>
+  </html>
